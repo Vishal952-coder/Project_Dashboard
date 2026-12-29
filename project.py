@@ -241,4 +241,4 @@ if uploaded_file is not None:
         )
 
 else:
-    st.info("📂 Please upload an Excel (.xlsx) file.")py
+    st.info("📂 Please upload an Excel (.xlsx) file.")
