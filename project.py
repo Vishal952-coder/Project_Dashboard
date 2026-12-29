@@ -16,7 +16,7 @@ def load_excel(uploaded_file, sheet_name):
 # -----------------------------
 # Page Title
 # -----------------------------
-st.title("📊 Prototype Dashboard")
+st.title("📊 Radiative Cooling Dashboard")
 
 uploaded_file = st.file_uploader(
     "Upload Excel File",
@@ -241,4 +241,4 @@ if uploaded_file is not None:
         )
 
 else:
-    st.info("📂 Please upload an Excel (.xlsx) file.")
+    st.info("📂 Please upload an Excel (.xlsx) file.")py
